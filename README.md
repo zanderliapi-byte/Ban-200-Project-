@@ -11,5 +11,5 @@ Download `rows.csv` from [Kaggle](https://www.kaggle.com/datasets/selener/consum
 ## Files
 
 - `cfpb_nlp_project.py` — main project code
-- `cfpb_nlp_project.ipynb` — Jupyter notebook version
+- `cfpb_nlp_project.ipynb` — Jupyter notebook version use cfpb_nlp_project.ipynb (1) if your computer is slow 
 - `figures/` — output visualizations
